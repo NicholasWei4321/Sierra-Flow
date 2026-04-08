@@ -1,0 +1,29 @@
+gauges:
+  - gauge_id: "11264500"
+    gauge_name: "Merced River at Happy Isles Bridge near Yosemite, CA"
+    gauge_lat: 37.73130354
+    gauge_lon: -119.5590243
+    primary_snow_station_id: "DAN"
+    primary_snow_station_name: "Dana Meadows"
+    secondary_snow_station_id: null
+    secondary_snow_station_name: null
+    notes: "Upper Merced headwaters gauge inside Yosemite with a long daily flow record; Dana Meadows is a nearby high-elevation Sierra snow sensor with daily SWE from CDEC. Pairing is plausible but not a delineated basin match."
+  - gauge_id: "11439500"
+    gauge_name: "South Fork American River near Kyburz (river only), CA"
+    gauge_lat: 38.76351814
+    gauge_lon: -120.3285276
+    primary_snow_station_id: "CAP"
+    primary_snow_station_name: "Caples Lake"
+    secondary_snow_station_id: "BKL"
+    secondary_snow_station_name: "Blue Lakes"
+    notes: "Chosen for a long Sierra streamflow record and nearby, interpretable high-elevation snow stations. Upstream diversions and regulation are a caveat, so this gauge is suitable for a prototype rather than a clean naturalized study."
+  - gauge_id: "11189500"
+    gauge_name: "South Fork Kern River near Onyx, CA"
+    gauge_lat: 35.7374672
+    gauge_lon: -118.1736856
+    primary_snow_station_id: "CSV"
+    primary_snow_station_name: "Casa Vieja Meadows"
+    secondary_snow_station_id: null
+    secondary_snow_station_name: null
+    notes: "Southern Sierra gauge used to add geographic spread. Casa Vieja Meadows offers a straightforward nearby snow predictor. This is a pragmatic v1 pairing, not a hydrologically optimized one."
+

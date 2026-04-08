@@ -1,0 +1,24 @@
+project_name: sierra_flow_demo
+study_period:
+  start_date: "2004-10-01"
+  end_date: "2022-09-30"
+weekly:
+  freq: "W-SUN"
+modeling:
+  lag_weeks: 8
+  horizons: [2, 4]
+split:
+  train_end: "2015-09-27"
+  val_end: "2018-09-30"
+  test_end: "2022-09-25"
+paths:
+  gauge_station_map: "configs/gauge_station_map.yaml"
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  outputs_dir: "outputs"
+runtime:
+  force_refresh: false
+  run_horizons: [2]
+  plot_gauge_id: "11264500"
+  core_plot_models: ["persistence", "flow_ar_linear", "antecedent_linear", "gradient_boosting"]
+  relative_rmse_baseline: "antecedent_linear"

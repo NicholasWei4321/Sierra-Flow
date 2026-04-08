@@ -1,0 +1,8 @@
+matplotlib>=3.8
+netCDF4>=1.7
+numpy>=1.26
+pandas>=2.2
+PyYAML>=6.0
+requests>=2.32
+scikit-learn>=1.5
+xarray>=2024.6
